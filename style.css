@@ -1,0 +1,668 @@
+/* ==================================
+   RESET
+================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    color: #173b4d;
+    background: #f7fbfc;
+}
+
+
+/* ==================================
+   NAVBAR
+================================== */
+
+.main-navbar {
+    width: 100%;
+    padding: 20px 0;
+
+    background: white;
+
+    border-bottom: 1px solid #edf1f2;
+}
+
+.logo {
+    font-size: 21px;
+
+    font-weight: 700;
+
+    color: #123d4f !important;
+}
+
+.logo-symbol {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 32px;
+    height: 32px;
+
+    margin-right: 7px;
+
+    border-radius: 8px;
+
+    background: #0c9db5;
+
+    color: white;
+}
+
+.main-navbar .nav-link {
+    color: #52707c !important;
+
+    font-size: 14px;
+
+    margin: 0 10px;
+
+    transition: 0.3s;
+}
+
+.main-navbar .nav-link:hover,
+.main-navbar .nav-link.active {
+    color: #0b9caf !important;
+}
+
+.nav-login {
+    text-decoration: none;
+
+    color: #264b58;
+
+    font-size: 14px;
+
+    margin-right: 20px;
+}
+
+.nav-signup {
+    text-decoration: none;
+
+    color: white;
+
+    background: #0a9eb8;
+
+    padding: 11px 20px;
+
+    border-radius: 25px;
+
+    font-size: 14px;
+
+    transition: 0.3s;
+}
+
+.nav-signup:hover {
+    background: #087e94;
+
+    color: white;
+}
+
+
+/* ==================================
+   HERO
+================================== */
+
+.hero-section {
+    background: #f5fbfc;
+
+    padding: 80px 0 100px;
+}
+
+.hero-row {
+    min-height: 500px;
+}
+
+.small-title {
+    color: #0a9caf;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+.hero-content h1 {
+    font-size: 62px;
+
+    line-height: 1.12;
+
+    font-weight: 700;
+
+    color: #143d4e;
+
+    margin: 20px 0;
+}
+
+.hero-content h1 span {
+    display: block;
+
+    color: #0a9eb8;
+}
+
+.hero-content p {
+    max-width: 520px;
+
+    color: #6d858e;
+
+    font-size: 16px;
+
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+}
+
+
+/* ==================================
+   HERO BUTTONS
+================================== */
+
+.hero-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+.explore-btn {
+    background: #0a9eb8;
+
+    color: white;
+
+    padding: 14px 28px;
+
+    border-radius: 8px;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+.explore-btn:hover {
+    background: #087f94;
+
+    color: white;
+}
+
+.watch-btn {
+    text-decoration: none;
+
+    color: #244c5a;
+
+    font-size: 14px;
+
+    font-weight: 500;
+}
+
+.play-icon {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: 35px;
+    height: 35px;
+
+    margin-right: 8px;
+
+    border-radius: 50%;
+
+    background: white;
+
+    color: #0a9eb8;
+
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+
+    font-size: 11px;
+}
+
+
+/* ==================================
+   HERO IMAGE
+================================== */
+
+.destination-area {
+    position: relative;
+
+    width: 90%;
+
+    margin-left: auto;
+}
+
+.hero-image {
+    width: 100%;
+
+    height: 480px;
+
+    object-fit: cover;
+
+    border-radius: 180px 180px 20px 20px;
+
+    box-shadow: 0 20px 50px rgba(25, 70, 80, 0.15);
+}
+
+
+/* ==================================
+   DESTINATION CARD
+================================== */
+
+.destination-card {
+    position: absolute;
+
+    bottom: 30px;
+
+    left: -50px;
+
+    width: 240px;
+
+    padding: 20px;
+
+    background: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+}
+
+.rating {
+    color: #f3b323;
+
+    font-size: 13px;
+
+    margin-bottom: 8px;
+}
+
+.destination-card h5 {
+    font-size: 17px;
+
+    color: #183e4d;
+
+    margin-bottom: 3px;
+}
+
+.destination-card p {
+    color: #8a9ba1;
+
+    font-size: 12px;
+
+    margin-bottom: 12px;
+}
+
+.card-bottom strong {
+    color: #0a9eb8;
+
+    font-size: 20px;
+}
+
+.card-bottom span {
+    color: #89999f;
+
+    font-size: 11px;
+}
+
+
+/* ==================================
+   SEARCH SECTION
+================================== */
+
+.search-section {
+    position: relative;
+
+    margin-top: -45px;
+
+    z-index: 5;
+}
+
+.search-box {
+    background: white;
+
+    padding: 25px;
+
+    border-radius: 15px;
+
+    box-shadow: 0 15px 40px rgba(35, 75, 85, 0.12);
+}
+
+.search-item {
+    border-right: 1px solid #e5edef;
+
+    padding: 0 25px;
+}
+
+.search-item label {
+    display: block;
+
+    font-size: 10px;
+
+    color: #91a3a8;
+
+    font-weight: 600;
+
+    letter-spacing: 1px;
+
+    margin-bottom: 8px;
+}
+
+.input-content {
+    color: #4c6973;
+
+    font-size: 13px;
+}
+
+.input-content span {
+    margin-left: 6px;
+}
+
+.search-btn {
+    width: 100%;
+
+    padding: 15px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #0a9eb8;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 500;
+
+    transition: 0.3s;
+}
+
+.search-btn:hover {
+    background: #087f94;
+}
+
+
+/* ==================================
+   POPULAR SECTION
+================================== */
+
+.popular-section {
+    padding: 90px 0;
+
+    background: white;
+}
+
+.section-heading {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: end;
+
+    margin-bottom: 35px;
+}
+
+.section-heading span {
+    color: #0a9eb8;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    letter-spacing: 2px;
+}
+
+.section-heading h2 {
+    color: #173d4e;
+
+    font-size: 32px;
+
+    margin-top: 8px;
+}
+
+.section-heading a {
+    color: #0a9eb8;
+
+    text-decoration: none;
+
+    font-size: 13px;
+}
+
+
+/* ==================================
+   DESTINATION CARDS
+================================== */
+
+.place-card {
+    position: relative;
+
+    overflow: hidden;
+
+    height: 350px;
+
+    border-radius: 15px;
+
+    cursor: pointer;
+}
+
+.place-card img {
+    width: 100%;
+
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.place-card:hover img {
+    transform: scale(1.08);
+}
+
+.place-info {
+    position: absolute;
+
+    bottom: 0;
+
+    left: 0;
+
+    width: 100%;
+
+    padding: 25px;
+
+    color: white;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.75)
+    );
+}
+
+.place-info h4 {
+    font-size: 23px;
+
+    margin-bottom: 2px;
+}
+
+.place-info p {
+    font-size: 12px;
+
+    margin-bottom: 8px;
+
+    opacity: 0.9;
+}
+
+.place-info span {
+    font-size: 12px;
+
+    color: #baf5fc;
+}
+
+
+/* ==================================
+   FOOTER
+================================== */
+
+.footer {
+    padding: 60px 0 25px;
+
+    background: #123d4e;
+
+    color: white;
+}
+
+.footer h4 {
+    font-size: 21px;
+
+    margin-bottom: 15px;
+}
+
+.footer h4 span {
+    color: #44d2df;
+}
+
+.footer p {
+    color: #aac1c8;
+
+    font-size: 13px;
+
+    line-height: 1.7;
+}
+
+.footer h6 {
+    font-size: 14px;
+
+    margin-bottom: 18px;
+}
+
+.footer a {
+    display: block;
+
+    color: #aac1c8;
+
+    text-decoration: none;
+
+    font-size: 12px;
+
+    margin-bottom: 10px;
+}
+
+.footer a:hover {
+    color: white;
+}
+
+.footer hr {
+    border-color: rgba(255, 255, 255, 0.15);
+
+    margin-top: 35px;
+}
+
+.copyright {
+    text-align: center;
+
+    margin-top: 20px;
+
+    font-size: 11px !important;
+}
+
+
+/* ==================================
+   TABLET
+================================== */
+
+@media (max-width: 991px) {
+
+    .hero-section {
+        padding: 60px 0 90px;
+    }
+
+    .hero-content {
+        text-align: center;
+
+        margin-bottom: 60px;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .destination-area {
+        width: 85%;
+
+        margin: auto;
+    }
+
+    .search-item {
+        border-right: none;
+
+        border-bottom: 1px solid #e5edef;
+
+        padding: 15px;
+    }
+
+    .search-btn {
+        margin-top: 15px;
+    }
+
+}
+
+
+/* ==================================
+   MOBILE
+================================== */
+
+@media (max-width: 576px) {
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .hero-content p {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .destination-area {
+        width: 100%;
+    }
+
+    .hero-image {
+        height: 400px;
+
+        border-radius: 120px 120px 15px 15px;
+    }
+
+    .destination-card {
+        left: 15px;
+
+        bottom: 20px;
+    }
+
+    .section-heading {
+        align-items: start;
+
+        flex-direction: column;
+
+        gap: 15px;
+    }
+
+    .section-heading h2 {
+        font-size: 27px;
+    }
+
+    .place-card {
+        height: 300px;
+    }
+
+}
